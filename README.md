@@ -1,7 +1,7 @@
 - 👋 Hi there! My name is Justin Ng. I'm a Bachelor's Graduate from Hofstra University :D
 - 💻 Currently working as a Systems Engineer at [Elsevier](https://www.linkedin.com/company/elsevier/)
 - 👀 I’m interested in Cloud Engineering
-- 🌱 Currently learning: AWS, GitHub Actions
+- 🌱 Currently learning: AWS, GitHub Actions, Kubernetes
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/justinchunng/)
 - 🏸 Fun fact: I love Badminton!
 
